@@ -1,0 +1,13 @@
+'use client'
+
+import React, { useEffect } from 'react'
+
+export default function InstallBootstrap() {
+     useEffect(() => {
+        // @ts-ignore
+    import("bootstrap/dist/js/bootstrap.bundle.min.js");
+  }, []);
+  return (
+    <></>
+  )
+}
